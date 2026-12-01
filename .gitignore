@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data you should not commit
+*.zip
+*.h5
+*.ckpt
+/data/raw/
+train.csv
+test.csv
+
+# Secrets
+.env
+*.pem
+*.key
+*.ovpn
+credentials*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Arduino / LabVIEW build artefacts
+build/
+*.aliases
+*.lvlps
